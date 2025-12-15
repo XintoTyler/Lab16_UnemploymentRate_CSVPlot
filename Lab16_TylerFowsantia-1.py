@@ -14,8 +14,8 @@ from datetime import datetime
 
 import matplotlib.pyplot as plt
 
-#I don't the question asked for the .csv file included but it was just the same from the Lab 16 datasets
-path = Path('LabWork/Lab16_TF-1/OHUR.csv')
+
+path = Path('OHUR.csv')
 lines = path.read_text(encoding='utf-8').splitlines()
 
 reader = csv.reader(lines)
